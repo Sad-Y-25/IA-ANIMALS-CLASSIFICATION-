@@ -1,0 +1,25 @@
+
+<ImageAppUI>:
+    orientation: 'vertical'
+    spacing: 20
+    padding: 20
+
+    canvas.before:
+        Rectangle:
+            pos: self.pos
+            size: self.size
+            source: 'Pet FINDER.png'
+
+    BoxLayout:
+        size_hint_y: None
+        height: '48dp'
+
+    # Choose picture button
+    Button:
+        text: 'Choisir une image'
+        size_hint_y: None
+        height: '48dp'
+        font_size: '20sp'
+        background_color: 0.835, 0.592, 0.29, 1 
+        background_normal: '' 
+        on_release: root.choose_picture()
